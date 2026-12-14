@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mazucta — botid, taustasüsteemid ja tehisintellekt</title>
+<meta name="description" content="mazucta viis projekti: broneerimine Telegrami ja Google Calendari kaudu, AI-assistent Instagrami Directis, reklaamitiimi kasum ja kahjum, uurimistööde kontroll Claude&#x27;iga ning klientide otsing e-posti teel.">
+<link rel="canonical" href="https://mazucta.onrender.com/et/">
+<link rel="alternate" hreflang="ru" href="https://mazucta.onrender.com/">
+<link rel="alternate" hreflang="en" href="https://mazucta.onrender.com/en/">
+<link rel="alternate" hreflang="et" href="https://mazucta.onrender.com/et/">
+<link rel="alternate" hreflang="x-default" href="https://mazucta.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="mazucta — botid, taustasüsteemid ja tehisintellekt">
+<meta property="og:description" content="mazucta viis projekti: broneerimine Telegrami ja Google Calendari kaudu, AI-assistent Instagrami Directis, reklaamitiimi kasum ja kahjum, uurimistööde kontroll Claude&#x27;iga ning klientide otsing e-posti teel.">
+<meta property="og:url" content="https://mazucta.onrender.com/et/">
+<meta property="og:locale" content="et_EE">
+<meta name="theme-color" content="#16324a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=1797289684">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": "et", "url": "https://mazucta.onrender.com/et/", "name": "mazucta — botid, taustasüsteemid ja tehisintellekt", "description": "mazucta viis projekti: broneerimine Telegrami ja Google Calendari kaudu, AI-assistent Instagrami Directis, reklaamitiimi kasum ja kahjum, uurimistööde kontroll Claude'iga ning klientide otsing e-posti teel.", "mainEntity": {"@type": "Person", "name": "mazucta", "url": "https://mazucta.onrender.com/et/", "sameAs": ["https://github.com/mazucta"], "knowsAbout": ["Telegram bots", "Google Calendar API", "LLM integration", "FastAPI", "Node.js"]}, "hasPart": [{"@type": "SoftwareSourceCode", "name": "Booking Hub", "codeRepository": "https://github.com/mazucta/Telegram-sign-up-bot"}, {"@type": "SoftwareSourceCode", "name": "uurimistöö", "codeRepository": "https://github.com/mazucta/uurimistoo"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Sisu juurde</a>
+
+<header class="hero" id="top">
+  <nav class="bar" aria-label="mazucta">
+    <a class="mark" href="/et/">mazucta</a>
+    <ul class="links">
+      <li><a href="#projects">Projektid</a></li>
+      <li><a href="#how">Lähenemine</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+    <ul class="langs" aria-label="Keel"><li><a href="/" hreflang="ru" lang="ru">RU</a></li><li><a href="/en/" hreflang="en" lang="en">EN</a></li><li><a href="/et/" hreflang="et" lang="et" aria-current="page">ET</a></li></ul>
+  </nav>
+  <div class="hero-in">
+    <div class="hero-text">
+      <h1>Ehitan süsteeme, mis töötavad ise</h1>
+      <p class="lead">Need broneerivad kliente, vastavad Instagramis, loevad reklaamitiimi raha, kontrollivad koolitöid ja otsivad tellijaid. Allpool on viis projekti ja igaühe puhul on näha, kuidas see seest töötab.</p>
+      <a class="btn" href="#projects">Vaata projekte <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="graph">
+      <svg viewBox="0 0 720 460" role="img" aria-label="Seoste kaart: viis projekti ja teenused, millega need suhtlevad. Booking Hub on seotud Telegrami, Google Calendari ja veebilehtedega; IG-assistent Instagrami, Gemini ja Booking Hubiga; TrafficHub Telegrami, Postgresi ja postbackidega; uurimistöö Claude&#x27;i ning .docx/.pdf failidega; Lead finder Google Placesi, Claude&#x27;i, e-posti ja Telegramiga."><path id="e0" class="e e-p1 e-tg" d="M215 165 Q291 125 340 55"/><path id="e1" class="e e-p1 e-cal" d="M215 165 Q173 97 105 55"/><path id="e2" class="e e-p1 e-web" d="M215 165 Q138 154 65 180"/><path id="e3" class="e e-p2 e-ig" d="M150 300 Q97 345 70 410"/><path id="e4" class="e e-p2 e-gem" d="M150 300 Q168 368 215 420"/><path id="e5" class="e e-p2 e-p1" d="M150 300 Q199 240 215 165"/><path id="e6" class="e e-p3 e-tg" d="M480 150 Q421 86 340 55"/><path id="e7" class="e e-p3 e-pg" d="M480 150 Q551 117 600 55"/><path id="e8" class="e e-p3 e-pb" d="M480 150 Q563 178 650 165"/><path id="e9" class="e e-p4 e-cl" d="M575 300 Q575 356 600 405"/><path id="e10" class="e e-p4 e-doc" d="M575 300 Q624 272 655 225"/><path id="e11" class="e e-p5 e-pl" d="M380 265 Q353 335 360 410"/><path id="e12" class="e e-p5 e-cl" d="M380 265 Q473 361 600 405"/><path id="e13" class="e e-p5 e-mail" d="M380 265 Q416 356 490 420"/><path id="e14" class="e e-p5 e-tg" d="M380 265 Q385 155 340 55"/><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-0s" repeatCount="indefinite"><mpath href="#e0"/></animateMotion></circle><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-1.1s" repeatCount="indefinite"><mpath href="#e5"/></animateMotion></circle><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-2.0s" repeatCount="indefinite"><mpath href="#e6"/></animateMotion></circle><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-0.6s" repeatCount="indefinite"><mpath href="#e9"/></animateMotion></circle><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-1.6s" repeatCount="indefinite"><mpath href="#e11"/></animateMotion></circle><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-2.6s" repeatCount="indefinite"><mpath href="#e13"/></animateMotion></circle><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-2.9s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion></circle><circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-1.9s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle><g class="n n-p n-p1"><rect x="160" y="151" width="110" height="28" rx="14"/><text x="215" y="169.5" text-anchor="middle">Booking Hub</text></g><g class="n n-p n-p2"><rect x="91" y="286" width="117" height="28" rx="14"/><text x="150" y="304.5" text-anchor="middle">IG Assistant</text></g><g class="n n-p n-p3"><rect x="429" y="136" width="102" height="28" rx="14"/><text x="480" y="154.5" text-anchor="middle">TrafficHub</text></g><g class="n n-p n-p4"><rect x="524" y="286" width="102" height="28" rx="14"/><text x="575" y="304.5" text-anchor="middle">uurimistöö</text></g><g class="n n-p n-p5"><rect x="325" y="251" width="110" height="28" rx="14"/><text x="380" y="269.5" text-anchor="middle">Lead finder</text></g><g class="n n-s n-tg"><rect x="297" y="41" width="87" height="28" rx="14"/><text x="340" y="59.5" text-anchor="middle">Telegram</text></g><g class="n n-s n-cal"><rect x="35" y="41" width="140" height="28" rx="14"/><text x="105" y="59.5" text-anchor="middle">Google Calendar</text></g><g class="n n-s n-web"><rect x="33" y="166" width="64" height="28" rx="14"/><text x="65" y="184.5" text-anchor="middle">Lehed</text></g><g class="n n-s n-ig"><rect x="23" y="396" width="94" height="28" rx="14"/><text x="70" y="414.5" text-anchor="middle">Instagram</text></g><g class="n n-s n-gem"><rect x="179" y="406" width="72" height="28" rx="14"/><text x="215" y="424.5" text-anchor="middle">Gemini</text></g><g class="n n-s n-pl"><rect x="298" y="396" width="125" height="28" rx="14"/><text x="360" y="414.5" text-anchor="middle">Google Places</text></g><g class="n n-s n-mail"><rect x="443" y="406" width="94" height="28" rx="14"/><text x="490" y="424.5" text-anchor="middle">SMTP/IMAP</text></g><g class="n n-s n-cl"><rect x="564" y="391" width="72" height="28" rx="14"/><text x="600" y="409.5" text-anchor="middle">Claude</text></g><g class="n n-s n-pg"><rect x="557" y="41" width="87" height="28" rx="14"/><text x="600" y="59.5" text-anchor="middle">Postgres</text></g><g class="n n-s n-pb"><rect x="607" y="151" width="87" height="28" rx="14"/><text x="650" y="169.5" text-anchor="middle">postback</text></g><g class="n n-s n-doc"><rect x="604" y="211" width="102" height="28" rx="14"/><text x="655" y="229.5" text-anchor="middle">.docx/.pdf</text></g></svg>
+      <figcaption>Elav kaart: projektid ja teenused, mille kaudu need suhtlevad</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main id="main">
+<section class="index" id="projects" aria-labelledby="idx-h">
+  <h2 id="idx-h" class="vh">Viis projekti</h2>
+  <ol>
+    <li><a href="#booking"><span class="dot d1"></span><b>Booking Hub</b><span>Broneerimine meistritele: Telegram + Google Calendar</span></a></li>
+    <li><a href="#assistant"><span class="dot d2"></span><b>IG Assistant</b><span>AI-assistent Instagrami Directis</span></a></li>
+    <li><a href="#traffic"><span class="dot d3"></span><b>TrafficHub</b><span>Reklaamitiimi kasum ja kampaaniad</span></a></li>
+    <li><a href="#uurimis"><span class="dot d4"></span><b>uurimistöö</b><span>Uurimistööde kontroll Claude'iga</span></a></li>
+    <li><a href="#leads"><span class="dot d5"></span><b>Lead finder</b><span>Klientide otsing e-postiga autopiloodil</span></a></li>
+  </ol>
+</section>
+
+<!-- 1. Booking Hub -->
+<article class="proj p1" id="booking" aria-labelledby="h1x">
+  <div class="proj-in">
+    <header class="ph">
+      <p class="pname">Booking Hub</p>
+      <h2 id="h1x">Üks broneerimise taustasüsteem paljudele meistrite lehtedele</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>Ülesanne</dt><dd>Igal meistril on oma leht, kuid broneering peab kohe jõudma tema Telegrami ja Google'i kalendrisse ning vaba aeg peab olema aus: arvesse lähevad isiklikud asjad, vabad päevad ja pikad protseduurid.</dd>
+        <dt>Lahendus</dt><dd>Üks teenus teenindab kõiki meistreid. Leht saadab soovi koos meistri id-ga, bot edastab selle meistrile, sündmus tekib tema kalendrisse ja vorm pakub ainult päriselt vabu aegu.</dd>
+      </dl>
+      <details>
+        <summary>Kuidas see seest töötab</summary>
+        <ul><li>Hõivatus arvutatakse 15-minutilisel võrgustikul <em>kõigist</em> kalendri sündmustest, mitte ainult boti broneeringutest. Teised sündmused loetakse meistri ajavööndis.</li><li>Kestus võetakse teenuse tekstist: „60 min”, „3 h”, „4–5 h”, „2 t”. Vahemiku puhul arvestatakse ülempiiri ja pikk broneering sulgeb kõik ajad, millega see kattub.</li><li>Sündmus „Vaba” aega ei blokeeri, terve päeva sündmus on vaba päev, mitmepäevane sulgeb iga oma päeva.</li><li>Uus meister on üks rida seadistuses. Superadmin saab <code>/admin</code> kaudu tegutseda iga meistri nimel.</li><li>Kalendri ligipääsu diagnostika annab täpse põhjuse: 404 tähendab, et kalendrit pole jagatud, 403, et õigus on ainult lugeda.</li></ul>
+      </details>
+      <p class="stack"><span class="vh">Tehnoloogiad: </span>Node.js · Telegram Bot API · Google Calendar API · Render</p>
+      <p class="meta">37 commiti · kasutusel mitmel meistril · <a href="https://github.com/mazucta/Telegram-sign-up-bot">Kood GitHubis ↗</a></p>
+    </div>
+    <div class="scene cal" aria-hidden="true" data-ms="1100" data-hold="4200">
+      <div class="cal-col">
+        <div class="cal-head"><span>N, 18. dets</span><span class="mono">Europe/Tallinn</span></div>
+        <div class="cal-grid">
+          <span class="hr" style="--t:0">10</span><span class="hr" style="--t:1">11</span><span class="hr" style="--t:2">12</span><span class="hr" style="--t:3">13</span><span class="hr" style="--t:4">14</span><span class="hr" style="--t:5">15</span><span class="hr" style="--t:6">16</span><span class="hr" style="--t:7">17</span><span class="hr" style="--t:8">18</span><span class="hr" style="--t:9">19</span>
+          <div class="ev free"><span>„Vaba” · tööpäev, ei blokeeri</span></div>
+          <div class="ev busy" style="--s:2;--d:1">Isiklik</div>
+          <div class="ev new" data-at="3" style="--s:4;--d:3"><b>Juuste värvimine · 3 h</b><span class="mono">14:00–17:00</span></div>
+        </div>
+      </div>
+      <div class="cal-side">
+        <div class="toast" data-at="1"><span class="tg">✈</span><div><b>Uus broneering</b><span>Juuste värvimine (3 h), N 14:00</span></div></div>
+        <p class="parse mono" data-at="2">„3 h” → 180 min → 12 aega</p>
+        <p class="slots-h">Vabad ajad lehel</p>
+        <ul class="slots mono">
+          <li>11:00</li><li class="gone">12:00</li><li class="gone">12:30</li><li>13:00</li>
+          <li>14:00<i data-at="4"></i></li><li>15:00<i data-at="4"></i></li><li>16:00<i data-at="4"></i></li><li>17:00</li><li>18:00</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 2. Instagram assistant -->
+<article class="proj p2" id="assistant" aria-labelledby="h2x">
+  <div class="proj-in flip">
+    <header class="ph">
+      <p class="pname">IG Assistant</p>
+      <h2 id="h2x">Assistent, kes vastab klientidele Directis, kuni meister töötab</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>Ülesanne</dt><dd>Meister kaotab kliente, kui ta on hõivatud: Directi kirjutatakse igal ajal, peamiselt vene ja ukraina keeles, ja keegi ei taha oodata.</dd>
+        <dt>Lahendus</dt><dd>Bot vastab ise, meistri sõnadega, kuid broneerib ainult tema kaudu: soov läheb Booking Hubi, sealt meistri Telegrami ja klient kuuleb „kinnitatud” alles pärast meistri nupuvajutust.</dd>
+      </dl>
+      <details>
+        <summary>Kuidas see seest töötab</summary>
+        <ul><li>Mudel valiti Claude'i, OpenAI, Gemini ja DeepSeeki võrdluses. DeepSeek jäi GDPR-i tõttu välja. Vastuseid kirjutab Gemini Flash-Lite: kiire ja odav iga sõnumi kohta.</li><li>Vanad vestlused töötleb tugevam mudel (Gemini Pro) teadmiskaartideks: hinnad, teenused, kuidas meister tavaliselt vastab.</li><li>Millal vestlus inimesele anda, otsustab serveri kood, mitte mudeli kõhutunne.</li><li>Bot õpib meistri käsitsi vastustest: Meta webhook saadab tema sõnumite kaja tagasi.</li><li>Suhtleb salongi päris klientidega.</li></ul>
+      </details>
+      <p class="stack"><span class="vh">Tehnoloogiad: </span>Instagram Messaging API · Gemini · Booking Hub API · Render</p>
+      <p class="meta">kasutusel päris klientidega</p>
+    </div>
+    <div class="scene chat" aria-hidden="true" data-ms="1300" data-hold="4200">
+      <div class="dm">
+        <p class="who">Klient</p>
+        <p class="msg in" data-at="1">Добрий день! Скільки коштує фарбування на довге волосся?</p>
+        <p class="who r" data-at="2">Assistent</p>
+        <p class="msg out" data-at="2">Залежить від довжини і стану. Надішліть фото, і я підкажу точніше. Записати вас на консультацію?</p>
+        <p class="msg in" data-at="3">Так, у четвер після 15:00</p>
+        <p class="sys mono" data-at="4">soov → Booking Hub → meistri Telegram</p>
+        <p class="msg out" data-at="6">Готово! Четвер, 15:30 — чекаємо на вас 🤍</p>
+      </div>
+      <div class="tgcard" data-at="4">
+        <p class="who">Meister Telegramis</p>
+        <p class="req">Konsultatsioon · N 15:30</p>
+        <div class="btns"><span class="b ok" data-at="5" data-keep>✓ Kinnita</span><span class="b">Muu aeg</span></div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 3. TrafficHub -->
+<article class="proj p3 dark" id="traffic" aria-labelledby="h3x">
+  <div class="proj-in">
+    <header class="ph">
+      <p class="pname">TrafficHub</p>
+      <h2 id="h3x">Reklaamitiimi raha ühes tabelis</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>Ülesanne</dt><dd>5–15 inimesest tiim ostab liiklust paljudest kontodest. Kulu, tulu ja tasuvus on laiali tabelites ja vestlustes ning keegi ei tea kindlalt, milline kampaania teenib.</dd>
+        <dt>Lahendus</dt><dd>Veebikabinet ja Telegrami bot ühes protsessis. Iga kampaania saab sildi nagu <code>b17</code>: see läheb kampaania nimesse ja lingi sisse ning kulu ja konversioonid seostuvad selle järgi ise.</dd>
+      </dl>
+      <details>
+        <summary>Kuidas see seest töötab</summary>
+        <ul><li>Kogu raha on ühes tehingute tabelis. Kasumiaruanne on selle koondamine: päeva, ostja, kampaania, pakkumise ja allika kaupa, koos parimate ja halvimatega.</li><li>Postbackid tulevad aadressile <code>/pb</code>. Korduv postback ei saa tulu kahekordistada: unikaalne indeks paarile (allikas, väline id).</li><li>Valuutakursid tõmmatakse vajaduse korral ja salvestatakse vahemällu.</li><li>Viis rolli: omanik, juht, ostja, looja, farmer. Sisselogimine Telegram Loginiga, ilma paroolideta.</li><li>Botis: kulu ja tulu vabas tekstis, <code>/pnl</code> ja kampaaniad koos ROI-ga. Telefonis töötab kabinet minirakendusena.</li></ul>
+      </details>
+      <p class="stack"><span class="vh">Tehnoloogiad: </span>FastAPI · aiogram · Postgres · Chart.js · Render</p>
+      <p class="meta">FastAPI + bot ühes protsessis · Postgres Renderis</p>
+    </div>
+    <div class="scene trace" aria-hidden="true" data-ms="1000" data-hold="4200">
+      <ol class="hops mono">
+        <li data-at="1"><span>Kampaania</span><code>FB_dating_DE_<mark>b17</mark></code></li>
+        <li data-at="2"><span>Link</span><code>offer.example/?sub=<mark>b17</mark></code></li>
+        <li data-at="3"><span>Postback</span><code>POST /pb sub=<mark>b17</mark> payout=42.00</code></li>
+        <li data-at="4"><span>Tehing</span><code class="ok">+42.00 USD · <mark>b17</mark> · conversion</code></li>
+        <li data-at="5"><span>Korduv postback</span><code class="bad">tagasi lükatud: paar (allikas, id) on juba olemas</code></li>
+      </ol>
+      <div class="chart">
+        <p class="chart-h"><span>ROI kampaaniate kaupa</span><span class="demo">näidisandmed</span></p>
+        <div class="bars mono">
+          <div class="col"><span class="bv" style="--h:38%"></span><b>b12</b></div>
+          <div class="col neg"><span class="bv" style="--h:14%"></span><b>b15</b></div>
+          <div class="col hot"><span class="bv grow" data-at="4" data-keep style="--h0:22%;--h:71%"></span><b>b17</b></div>
+          <div class="col"><span class="bv" style="--h:47%"></span><b>b21</b></div>
+          <div class="col"><span class="bv" style="--h:29%"></span><b>b24</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 4. uurimistöö -->
+<article class="proj p4" id="uurimis" aria-labelledby="h4x">
+  <div class="proj-in flip">
+    <header class="ph">
+      <p class="pname">uurimistöö</p>
+      <h2 id="h4x">Õpetaja laadib töö üles ja saab analüüsi</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>Ülesanne</dt><dd>12. klassi uurimistöö kontroll võtab tunde: vormistus kooli reeglite järgi, kas allikad on olemas ja ütlevad seda, mida neile omistatakse, ning hinne kaheksa kriteeriumi järgi.</dd>
+        <dt>Lahendus</dt><dd>Programm loeb .docx või .pdf faili. Vormistust kontrollib kood, Claude avab iga allika ja võrdleb seda viite kõrval oleva tekstiga, mudel pakub kriteeriumide punkte ja õpetaja paneb need.</dd>
+      </dl>
+      <details>
+        <summary>Kuidas see seest töötab</summary>
+        <ul><li>Word hoiab vormingut kolmes kihis: dokumendi vaikeväärtused, laad koos vanemaga, lõigu otsesätted. Kood liidab need nagu Word, seega näeb ta sama, mida õpetaja ekraanil.</li><li>PDF-is pole laade. Read ja lõigud taastatakse tähtede koordinaatide järgi ning mida ei saa ausalt mõõta, märgitakse kontrollimata, mitte veaks.</li><li>Mingit „AI protsenti”: detektorid süüdistavad lapsi valesti. Selle asemel tähelepanekud: toimetamise aeg ja muudatuste arv faili omadustest, fotode metaandmed (C2PA, EXIF, viibad PNG-s).</li><li>Õpilaste tööd on andmebaasis krüptitud AES-256-GCM-iga andmebaasi enda trigerite abil. Võti on võtmehoidjas või keskkonnamuutujas, mitte andmete kõrval.</li><li>Liides ukraina ja eesti keeles. Tunnimaterjalid saab eksportida Kahooti ja Canvasse.</li></ul>
+      </details>
+      <p class="stack"><span class="vh">Tehnoloogiad: </span>Python · Flask · SQLite · Claude (web_fetch, web_search) · Render</p>
+      <p class="meta">59 commiti · avatud lähtekood · <a href="https://github.com/mazucta/uurimistoo">Kood GitHubis ↗</a></p>
+    </div>
+    <div class="scene layers" aria-hidden="true" data-ms="1100" data-hold="4500">
+      <div class="stackl">
+        <div class="sheet" data-at="1"><span class="k">Dokumendi vaikeväärtused</span><span class="mono">Calibri 11 · reavahe 1,08</span></div>
+        <div class="sheet" data-at="2"><span class="k">Laad „Põhitekst”</span><span class="mono">Times New Roman 12 · reavahe 1,5</span></div>
+        <div class="sheet" data-at="3"><span class="k">Lõigu otsesäte</span><span class="mono">reavahe 1,0</span></div>
+      </div>
+      <div class="result" data-at="4"><span class="k">Tulemus nagu Wordis</span><span class="mono">Times New Roman 12 · reavahe <b>1,0</b></span><span class="pill bad">peab olema 1,5</span></div>
+      <p class="hit" data-at="5">8/24: „Koolid raiskavad palju soojust…” ja veel 7</p>
+      <div class="src" data-at="6"><span class="k">Allikas</span><span class="mono">Elering · Elektriturg 2024</span><span class="pill ok">on olemas</span><span class="pill warn">kinnitab osaliselt</span></div>
+    </div>
+  </div>
+</article>
+
+<!-- 5. Lead finder -->
+<article class="proj p5" id="leads" aria-labelledby="h5x">
+  <div class="proj-in">
+    <header class="ph">
+      <p class="pname">Lead finder</p>
+      <h2 id="h5x">Leiab iga päev ettevõtteid ja kirjutab igaühele isiklikult</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>Ülesanne</dt><dd>Leida Eestis väikeettevõtted, kes vajavad kodulehte või automatiseerimist, ja kirjutada igaühele isiklikult. Mitte massikiri: ühesugused kirjad lähevad rämpsposti ja rikuvad domeeni.</dd>
+        <dt>Lahendus</dt><dd>Igapäevane konveier: Google Places leiab ettevõtted nišši ja linna järgi, skript loeb nende lehte ja leiab e-posti, Claude kirjutab esimese kirja lehe enda keeles. Edasi kaks meeldetuletust ja vastused jõuavad Telegrami.</dd>
+      </dl>
+      <details>
+        <summary>Kuidas see seest töötab</summary>
+        <ul><li>Esimene kiri haakub millegagi, mis on ettevõtte lehel näha, mitte malliga.</li><li>Alguses 25 kirja päevas: piir kasvab koos domeeni mainega.</li><li>IMAP jälgib postkasti: vastus või tagastatud kiri peatab ahela kohe, et keegi ei saaks meeldetuletust pärast „ei”-d.</li><li>Nišid käivad hooaja järgi: raamatupidamine, rehvid ja autoteenindus, koristus ja lumetõrje.</li><li>Umbes 300 rida Pythoni standardteegiga, ilma raamistiketa. Käivitub ajakava järgi launchd kaudu.</li></ul>
+      </details>
+      <p class="stack"><span class="vh">Tehnoloogiad: </span>Python stdlib · Google Places API · Claude · SMTP/IMAP · Telegram · launchd</p>
+      <p class="meta">sõltuvusteta Python · käivitub iga päev</p>
+    </div>
+    <div class="scene pipe" aria-hidden="true" data-ms="900" data-hold="4200">
+      <ol class="stages mono">
+        <li data-at="1" data-keep>Google Places</li><li data-at="2" data-keep>Leht</li><li data-at="3" data-keep>E-post</li><li data-at="4" data-keep>Claude</li><li data-at="5" data-keep>Saatmine</li>
+      </ol>
+      <div class="letter">
+        <p class="subj mono" data-at="4">Teema: broneerimine teie kodulehel</p>
+        <p data-at="4">Tere! Vaatasin teie kodulehte: praegu saab aega broneerida ainult telefoni teel.</p>
+        <p data-at="5">Saan teha väikese vormi, mis paneb aja otse teie kalendrisse. Kas sobiks lühike kõne?</p>
+      </div>
+      <ol class="chain mono">
+        <li data-at="6">päev 0 · kiri</li><li data-at="7">+3 päeva · meeldetuletus</li><li class="ok" data-at="8">vastus → Telegram, ahel peatatud</li><li class="x" data-at="8">+4 päeva · meeldetuletus</li>
+      </ol>
+    </div>
+  </div>
+</article>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <h2 id="how-h">Kuidas ma töötan</h2>
+  <div class="how-list">
+    <div><h3>Turvalisus enne üleandmist, mitte pärast</h3><p>Andmete krüpteerimine, piirangud parooli arvamisele ja päringute sagedusele, saladused ainult keskkonnamuutujates. Kontrollin seda enne, kui süsteem päris inimestega kohtub.</p></div>
+    <div><h3>Süsteem ütleb, mida ta ei tea</h3><p>Kui midagi ei saa usaldusväärselt kontrollida, ütleb programm seda otse, mitte ei mõtle vastust välja. Mudel pakub, inimene otsustab.</p></div>
+    <div><h3>Enesekontroll igas osas</h3><p>Failide lugemisel, punktide arvutamisel, broneeringu kestusel ja tõlgetel on oma kontrollid, mis käivituvad ühe käsuga.</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="c-h">
+  <h2 id="c-h">Vajate sarnast süsteemi?</h2>
+  <p>Bot, broneerimine, automatiseerimine või AI, mis töötab teie klientidega. Kirjutage ja võtame ülesande lahti.</p>
+  <a class="btn" href="https://github.com/mazucta">Kirjuta GitHubis ↗</a>
+</section>
+</main>
+
+<footer class="foot"><p>mazucta · käsitsi tehtud, ilma lehetegijata</p><ul class="langs"><li><a href="/" hreflang="ru" lang="ru">RU</a></li><li><a href="/en/" hreflang="en" lang="en">EN</a></li><li><a href="/et/" hreflang="et" lang="et" aria-current="page">ET</a></li></ul></footer>
+<script src="/assets/app.js?v=1797289684" defer></script>
+</body>
+</html>

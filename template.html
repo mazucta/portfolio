@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{meta_title}}</title>
+<meta name="description" content="{{meta_desc}}">
+<link rel="canonical" href="{{url}}">
+{{hreflang}}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{meta_title}}">
+<meta property="og:description" content="{{meta_desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:locale" content="{{og_locale}}">
+<meta name="theme-color" content="#16324a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v={{ver}}">
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="hero" id="top">
+  <nav class="bar" aria-label="mazucta">
+    <a class="mark" href="{{home}}">mazucta</a>
+    <ul class="links">
+      <li><a href="#projects">{{nav_projects}}</a></li>
+      <li><a href="#how">{{nav_how}}</a></li>
+      <li><a href="#contact">{{nav_contact}}</a></li>
+    </ul>
+    <ul class="langs" aria-label="{{lang_label}}">{{langlinks}}</ul>
+  </nav>
+  <div class="hero-in">
+    <div class="hero-text">
+      <h1>{{hero_h1}}</h1>
+      <p class="lead">{{hero_lead}}</p>
+      <a class="btn" href="#projects">{{hero_cta}} <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="graph">
+      {{graph}}
+      <figcaption>{{graph_note}}</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main id="main">
+<section class="index" id="projects" aria-labelledby="idx-h">
+  <h2 id="idx-h" class="vh">{{idx_title}}</h2>
+  <ol>
+    <li><a href="#booking"><span class="dot d1"></span><b>Booking Hub</b><span>{{p1_short}}</span></a></li>
+    <li><a href="#assistant"><span class="dot d2"></span><b>IG Assistant</b><span>{{p2_short}}</span></a></li>
+    <li><a href="#traffic"><span class="dot d3"></span><b>TrafficHub</b><span>{{p3_short}}</span></a></li>
+    <li><a href="#uurimis"><span class="dot d4"></span><b>uurimistöö</b><span>{{p4_short}}</span></a></li>
+    <li><a href="#leads"><span class="dot d5"></span><b>Lead finder</b><span>{{p5_short}}</span></a></li>
+  </ol>
+</section>
+
+<!-- 1. Booking Hub -->
+<article class="proj p1" id="booking" aria-labelledby="h1x">
+  <div class="proj-in">
+    <header class="ph">
+      <p class="pname">Booking Hub</p>
+      <h2 id="h1x">{{p1_h}}</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>{{lbl_task}}</dt><dd>{{p1_task}}</dd>
+        <dt>{{lbl_sol}}</dt><dd>{{p1_sol}}</dd>
+      </dl>
+      <details>
+        <summary>{{lbl_how}}</summary>
+        <ul><li>{{p1_d1}}</li><li>{{p1_d2}}</li><li>{{p1_d3}}</li><li>{{p1_d4}}</li><li>{{p1_d5}}</li></ul>
+      </details>
+      <p class="stack"><span class="vh">{{lbl_stack}}: </span>Node.js · Telegram Bot API · Google Calendar API · Render</p>
+      <p class="meta">{{p1_meta}} · <a href="https://github.com/mazucta/Telegram-sign-up-bot">{{lbl_code}} ↗</a></p>
+    </div>
+    <div class="scene cal" aria-hidden="true" data-ms="1100" data-hold="4200">
+      <div class="cal-col">
+        <div class="cal-head"><span>{{s1_day}}</span><span class="mono">Europe/Tallinn</span></div>
+        <div class="cal-grid">
+          <span class="hr" style="--t:0">10</span><span class="hr" style="--t:1">11</span><span class="hr" style="--t:2">12</span><span class="hr" style="--t:3">13</span><span class="hr" style="--t:4">14</span><span class="hr" style="--t:5">15</span><span class="hr" style="--t:6">16</span><span class="hr" style="--t:7">17</span><span class="hr" style="--t:8">18</span><span class="hr" style="--t:9">19</span>
+          <div class="ev free"><span>{{s1_free}}</span></div>
+          <div class="ev busy" style="--s:2;--d:1">{{s1_busy}}</div>
+          <div class="ev new" data-at="3" style="--s:4;--d:3"><b>{{s1_new}}</b><span class="mono">14:00–17:00</span></div>
+        </div>
+      </div>
+      <div class="cal-side">
+        <div class="toast" data-at="1"><span class="tg">✈</span><div><b>{{s1_toast_h}}</b><span>{{s1_toast_t}}</span></div></div>
+        <p class="parse mono" data-at="2">{{s1_parse}}</p>
+        <p class="slots-h">{{s1_slots}}</p>
+        <ul class="slots mono">
+          <li>11:00</li><li class="gone">12:00</li><li class="gone">12:30</li><li>13:00</li>
+          <li>14:00<i data-at="4"></i></li><li>15:00<i data-at="4"></i></li><li>16:00<i data-at="4"></i></li><li>17:00</li><li>18:00</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 2. Instagram assistant -->
+<article class="proj p2" id="assistant" aria-labelledby="h2x">
+  <div class="proj-in flip">
+    <header class="ph">
+      <p class="pname">IG Assistant</p>
+      <h2 id="h2x">{{p2_h}}</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>{{lbl_task}}</dt><dd>{{p2_task}}</dd>
+        <dt>{{lbl_sol}}</dt><dd>{{p2_sol}}</dd>
+      </dl>
+      <details>
+        <summary>{{lbl_how}}</summary>
+        <ul><li>{{p2_d1}}</li><li>{{p2_d2}}</li><li>{{p2_d3}}</li><li>{{p2_d4}}</li><li>{{p2_d5}}</li></ul>
+      </details>
+      <p class="stack"><span class="vh">{{lbl_stack}}: </span>Instagram Messaging API · Gemini · Booking Hub API · Render</p>
+      <p class="meta">{{p2_meta}}</p>
+    </div>
+    <div class="scene chat" aria-hidden="true" data-ms="1300" data-hold="4200">
+      <div class="dm">
+        <p class="who">{{s2_client}}</p>
+        <p class="msg in" data-at="1">Добрий день! Скільки коштує фарбування на довге волосся?</p>
+        <p class="who r" data-at="2">{{s2_bot}}</p>
+        <p class="msg out" data-at="2">Залежить від довжини і стану. Надішліть фото, і я підкажу точніше. Записати вас на консультацію?</p>
+        <p class="msg in" data-at="3">Так, у четвер після 15:00</p>
+        <p class="sys mono" data-at="4">{{s2_hub}}</p>
+        <p class="msg out" data-at="6">Готово! Четвер, 15:30 — чекаємо на вас 🤍</p>
+      </div>
+      <div class="tgcard" data-at="4">
+        <p class="who">{{s2_master}}</p>
+        <p class="req">{{s2_req}}</p>
+        <div class="btns"><span class="b ok" data-at="5" data-keep>✓ {{s2_ok}}</span><span class="b">{{s2_no}}</span></div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 3. TrafficHub -->
+<article class="proj p3 dark" id="traffic" aria-labelledby="h3x">
+  <div class="proj-in">
+    <header class="ph">
+      <p class="pname">TrafficHub</p>
+      <h2 id="h3x">{{p3_h}}</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>{{lbl_task}}</dt><dd>{{p3_task}}</dd>
+        <dt>{{lbl_sol}}</dt><dd>{{p3_sol}}</dd>
+      </dl>
+      <details>
+        <summary>{{lbl_how}}</summary>
+        <ul><li>{{p3_d1}}</li><li>{{p3_d2}}</li><li>{{p3_d3}}</li><li>{{p3_d4}}</li><li>{{p3_d5}}</li></ul>
+      </details>
+      <p class="stack"><span class="vh">{{lbl_stack}}: </span>FastAPI · aiogram · Postgres · Chart.js · Render</p>
+      <p class="meta">{{p3_meta}}</p>
+    </div>
+    <div class="scene trace" aria-hidden="true" data-ms="1000" data-hold="4200">
+      <ol class="hops mono">
+        <li data-at="1"><span>{{s3_camp}}</span><code>FB_dating_DE_<mark>b17</mark></code></li>
+        <li data-at="2"><span>{{s3_link}}</span><code>offer.example/?sub=<mark>b17</mark></code></li>
+        <li data-at="3"><span>{{s3_pb}}</span><code>POST /pb sub=<mark>b17</mark> payout=42.00</code></li>
+        <li data-at="4"><span>{{s3_tx}}</span><code class="ok">+42.00 USD · <mark>b17</mark> · conversion</code></li>
+        <li data-at="5"><span>{{s3_dup}}</span><code class="bad">{{s3_dup_t}}</code></li>
+      </ol>
+      <div class="chart">
+        <p class="chart-h"><span>{{s3_chart}}</span><span class="demo">{{demo}}</span></p>
+        <div class="bars mono">
+          <div class="col"><span class="bv" style="--h:38%"></span><b>b12</b></div>
+          <div class="col neg"><span class="bv" style="--h:14%"></span><b>b15</b></div>
+          <div class="col hot"><span class="bv grow" data-at="4" data-keep style="--h0:22%;--h:71%"></span><b>b17</b></div>
+          <div class="col"><span class="bv" style="--h:47%"></span><b>b21</b></div>
+          <div class="col"><span class="bv" style="--h:29%"></span><b>b24</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 4. uurimistöö -->
+<article class="proj p4" id="uurimis" aria-labelledby="h4x">
+  <div class="proj-in flip">
+    <header class="ph">
+      <p class="pname">uurimistöö</p>
+      <h2 id="h4x">{{p4_h}}</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>{{lbl_task}}</dt><dd>{{p4_task}}</dd>
+        <dt>{{lbl_sol}}</dt><dd>{{p4_sol}}</dd>
+      </dl>
+      <details>
+        <summary>{{lbl_how}}</summary>
+        <ul><li>{{p4_d1}}</li><li>{{p4_d2}}</li><li>{{p4_d3}}</li><li>{{p4_d4}}</li><li>{{p4_d5}}</li></ul>
+      </details>
+      <p class="stack"><span class="vh">{{lbl_stack}}: </span>Python · Flask · SQLite · Claude (web_fetch, web_search) · Render</p>
+      <p class="meta">{{p4_meta}} · <a href="https://github.com/mazucta/uurimistoo">{{lbl_code}} ↗</a></p>
+    </div>
+    <div class="scene layers" aria-hidden="true" data-ms="1100" data-hold="4500">
+      <div class="stackl">
+        <div class="sheet" data-at="1"><span class="k">{{s4_l1}}</span><span class="mono">{{s4_v1}}</span></div>
+        <div class="sheet" data-at="2"><span class="k">{{s4_l2}}</span><span class="mono">{{s4_v2}}</span></div>
+        <div class="sheet" data-at="3"><span class="k">{{s4_l3}}</span><span class="mono">{{s4_v3}}</span></div>
+      </div>
+      <div class="result" data-at="4"><span class="k">{{s4_res}}</span><span class="mono">{{s4_v4}}</span><span class="pill bad">{{s4_rule}}</span></div>
+      <p class="hit" data-at="5">{{s4_hit}}</p>
+      <div class="src" data-at="6"><span class="k">{{s4_src}}</span><span class="mono">Elering · Elektriturg 2024</span><span class="pill ok">{{s4_exists}}</span><span class="pill warn">{{s4_partly}}</span></div>
+    </div>
+  </div>
+</article>
+
+<!-- 5. Lead finder -->
+<article class="proj p5" id="leads" aria-labelledby="h5x">
+  <div class="proj-in">
+    <header class="ph">
+      <p class="pname">Lead finder</p>
+      <h2 id="h5x">{{p5_h}}</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>{{lbl_task}}</dt><dd>{{p5_task}}</dd>
+        <dt>{{lbl_sol}}</dt><dd>{{p5_sol}}</dd>
+      </dl>
+      <details>
+        <summary>{{lbl_how}}</summary>
+        <ul><li>{{p5_d1}}</li><li>{{p5_d2}}</li><li>{{p5_d3}}</li><li>{{p5_d4}}</li><li>{{p5_d5}}</li></ul>
+      </details>
+      <p class="stack"><span class="vh">{{lbl_stack}}: </span>Python stdlib · Google Places API · Claude · SMTP/IMAP · Telegram · launchd</p>
+      <p class="meta">{{p5_meta}}</p>
+    </div>
+    <div class="scene pipe" aria-hidden="true" data-ms="900" data-hold="4200">
+      <ol class="stages mono">
+        <li data-at="1" data-keep>Google Places</li><li data-at="2" data-keep>{{s5_site}}</li><li data-at="3" data-keep>{{s5_mail}}</li><li data-at="4" data-keep>Claude</li><li data-at="5" data-keep>{{s5_send}}</li>
+      </ol>
+      <div class="letter">
+        <p class="subj mono" data-at="4">Teema: broneerimine teie kodulehel</p>
+        <p data-at="4">Tere! Vaatasin teie kodulehte: praegu saab aega broneerida ainult telefoni teel.</p>
+        <p data-at="5">Saan teha väikese vormi, mis paneb aja otse teie kalendrisse. Kas sobiks lühike kõne?</p>
+      </div>
+      <ol class="chain mono">
+        <li data-at="6">{{s5_d0}}</li><li data-at="7">{{s5_d3}}</li><li class="ok" data-at="8">{{s5_reply}}</li><li class="x" data-at="8">{{s5_d7}}</li>
+      </ol>
+    </div>
+  </div>
+</article>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <h2 id="how-h">{{how_h}}</h2>
+  <div class="how-list">
+    <div><h3>{{how1_h}}</h3><p>{{how1_t}}</p></div>
+    <div><h3>{{how2_h}}</h3><p>{{how2_t}}</p></div>
+    <div><h3>{{how3_h}}</h3><p>{{how3_t}}</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="c-h">
+  <h2 id="c-h">{{c_h}}</h2>
+  <p>{{c_t}}</p>
+  <a class="btn" href="https://github.com/mazucta">{{c_btn}} ↗</a>
+</section>
+</main>
+
+<footer class="foot"><p>{{foot}}</p><ul class="langs">{{langlinks}}</ul></footer>
+<script src="/assets/app.js?v={{ver}}" defer></script>
+</body>
+</html>
