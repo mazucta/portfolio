@@ -20,9 +20,10 @@
   --green: oklch(0.55 0.11 168);
   --orange: oklch(0.62 0.16 45);
 
-  --display: "Unbounded", "Golos Text", system-ui, sans-serif;
-  --text: "Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --display: "Geologica", system-ui, sans-serif;
+  --text: "Geologica", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Geologica", system-ui, sans-serif; /* labels: same family, small + tabular figures */
+  --code: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1); /* ease-out-quint */
   --pad: clamp(1.25rem, 4vw, 3.5rem);
@@ -39,7 +40,8 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--brass-ink); outline-offset: 3px; border-radius: 4px; }
 .dark :focus-visible, .hero :focus-visible { outline-color: var(--brass); }
-code, .mono { font-family: var(--mono); font-size: 0.86em; }
+.mono { font-variant-numeric: tabular-nums; }
+code, .hops code, .parse { font-family: var(--code); font-size: 0.86em; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: 1rem; top: -4rem; z-index: var(--z-skip); background: var(--brass); color: var(--deep); padding: .6rem 1rem; border-radius: 8px; font-weight: 600; }
 .skip:focus { top: 1rem; }
@@ -65,7 +67,7 @@ code, .mono { font-family: var(--mono); font-size: 0.86em; }
 .langs a:hover { color: var(--on-deep); }
 
 .hero-in { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; padding-top: clamp(2rem, 6vw, 5rem); }
-.hero h1 { font: 600 clamp(2rem, 1.9rem + 2.3vw, 3.9rem)/1.06 var(--display); letter-spacing: -0.025em; }
+.hero h1 { font: 600 clamp(2rem, 1.9rem + 2.3vw, 3.9rem)/1.04 var(--display); letter-spacing: -0.035em; }
 .lead { font-size: clamp(1.05rem, 1rem + .3vw, 1.22rem); line-height: 1.66; color: var(--on-deep-muted); max-width: 36rem; margin: 1.6rem 0 2.2rem; }
 .btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 48px; padding: .8rem 1.4rem; border-radius: 999px; background: var(--brass); color: oklch(0.22 0.04 236); font-weight: 600; text-decoration: none; transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -10px oklch(0.83 0.13 82 / .7); }
@@ -277,14 +279,7 @@ details li::marker { color: var(--acc); }
 .toast.dk { position: absolute; right: 0; bottom: -1.5rem; max-width: 17rem; background: var(--on-deep); color: var(--deep); border: 0; }
 .toast.dk span:not(.tg) { color: var(--muted); }
 
-/* ---------- How / contact / footer ---------- */
-.how { max-width: var(--max); margin: 0 auto; padding: clamp(4rem, 9vw, 8rem) var(--pad); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(2rem, 5vw, 5rem); }
-.how h2 { font: 600 clamp(1.8rem, 1.3rem + 2vw, 3rem)/1.1 var(--display); letter-spacing: -0.02em; }
-.how-list { display: grid; gap: 2.4rem; }
-.how-list > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
-.how h3 { font: 500 1.15rem/1.3 var(--display); letter-spacing: -0.01em; }
-.how p { margin: 0; color: var(--muted); }
-
+/* ---------- Contact / footer ---------- */
 .contact { background: var(--cobalt); color: var(--on-deep); padding: clamp(4rem, 9vw, 7rem) var(--pad); text-align: center; }
 .contact h2 { font: 600 clamp(1.9rem, 1.4rem + 2.6vw, 3.6rem)/1.08 var(--display); letter-spacing: -0.025em; }
 .contact p { max-width: 34rem; margin: 1.2rem auto 2rem; color: oklch(0.92 0.02 230); font-size: 1.1rem; }
@@ -295,7 +290,6 @@ details li::marker { color: var(--acc); }
 @media (max-width: 960px) {
   .hero-in { grid-template-columns: 1fr; }
   .proj-in, .proj-in.flip { grid-template-columns: 1fr; grid-template-areas: "ph" "scene" "body"; }
-  .how { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .links { display: none; }
@@ -309,7 +303,6 @@ details li::marker { color: var(--acc); }
   .kcol { min-height: 8rem; }
   .toast.dk { right: 0; bottom: auto; top: 0; }
   .hops li { grid-template-columns: 1fr; gap: .2rem; }
-  .how-list > div { grid-template-columns: 1fr; gap: .6rem; }
   .sheet:nth-child(2) { margin-left: .6rem; } .sheet:nth-child(3) { margin-left: 1.2rem; }
 }
 
