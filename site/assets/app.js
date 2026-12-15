@@ -1,4 +1,4 @@
-// Scenes: each [data-at=n] element gets .on once the scene reaches step n; loops while visible.
+// Scenes: [data-at=n] gets .on from step n (until step data-until, if set); loops while visible.
 document.documentElement.classList.add('js');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.querySelectorAll('.scene').forEach(scene => {
@@ -6,7 +6,7 @@ document.querySelectorAll('.scene').forEach(scene => {
   const last = Math.max(...items.map(i => +i.dataset.at));
   const ms = +scene.dataset.ms || 1000, hold = +scene.dataset.hold || 4000;
   let step = 0, timer = null;
-  const render = () => items.forEach(i => i.classList.toggle('on', +i.dataset.at <= step));
+  const render = () => items.forEach(i => i.classList.toggle('on', +i.dataset.at <= step && !(i.dataset.until && step >= +i.dataset.until)));
   if (reduce) { step = last; render(); return; }
   const tick = () => {
     step = step >= last ? 0 : step + 1;

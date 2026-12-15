@@ -48,13 +48,14 @@
 
 <main id="main">
 <section class="index" id="projects" aria-labelledby="idx-h">
-  <h2 id="idx-h" class="vh">{{idx_title}}</h2>
+  <h2 id="idx-h">{{idx_title}}</h2>
   <ol>
-    <li><a href="#booking"><span class="dot d1"></span><b>Booking Hub</b><span>{{p1_short}}</span></a></li>
-    <li><a href="#assistant"><span class="dot d2"></span><b>IG Assistant</b><span>{{p2_short}}</span></a></li>
-    <li><a href="#traffic"><span class="dot d3"></span><b>TrafficHub</b><span>{{p3_short}}</span></a></li>
-    <li><a href="#uurimis"><span class="dot d4"></span><b>uurimistöö</b><span>{{p4_short}}</span></a></li>
-    <li><a href="#leads"><span class="dot d5"></span><b>Lead finder</b><span>{{p5_short}}</span></a></li>
+    <li class="p1"><a href="#booking"><b>{{p1_name}}</b><span>{{p1_short}}</span></a></li>
+    <li class="p2"><a href="#assistant"><b>{{p2_name}}</b><span>{{p2_short}}</span></a></li>
+    <li class="p3"><a href="#traffic"><b>{{p3_name}}</b><span>{{p3_short}}</span></a></li>
+    <li class="p4"><a href="#uurimis"><b>{{p4_name}}</b><span>{{p4_short}}</span></a></li>
+    <li class="p5"><a href="#leads"><b>{{p5_name}}</b><span>{{p5_short}}</span></a></li>
+    <li class="p6"><a href="#crm"><b>{{p6_name}}</b><span>{{p6_short}}</span></a></li>
   </ol>
 </section>
 
@@ -62,11 +63,12 @@
 <article class="proj p1" id="booking" aria-labelledby="h1x">
   <div class="proj-in">
     <header class="ph">
-      <p class="pname">Booking Hub</p>
+      <p class="pname">{{p1_name}}</p>
       <h2 id="h1x">{{p1_h}}</h2>
     </header>
     <div class="body">
       <dl class="ts">
+        <dt>{{lbl_use}}</dt><dd>{{p1_use}}</dd>
         <dt>{{lbl_task}}</dt><dd>{{p1_task}}</dd>
         <dt>{{lbl_sol}}</dt><dd>{{p1_sol}}</dd>
       </dl>
@@ -104,11 +106,12 @@
 <article class="proj p2" id="assistant" aria-labelledby="h2x">
   <div class="proj-in flip">
     <header class="ph">
-      <p class="pname">IG Assistant</p>
+      <p class="pname">{{p2_name}}</p>
       <h2 id="h2x">{{p2_h}}</h2>
     </header>
     <div class="body">
       <dl class="ts">
+        <dt>{{lbl_use}}</dt><dd>{{p2_use}}</dd>
         <dt>{{lbl_task}}</dt><dd>{{p2_task}}</dd>
         <dt>{{lbl_sol}}</dt><dd>{{p2_sol}}</dd>
       </dl>
@@ -142,11 +145,12 @@
 <article class="proj p3 dark" id="traffic" aria-labelledby="h3x">
   <div class="proj-in">
     <header class="ph">
-      <p class="pname">TrafficHub</p>
+      <p class="pname">{{p3_name}}</p>
       <h2 id="h3x">{{p3_h}}</h2>
     </header>
     <div class="body">
       <dl class="ts">
+        <dt>{{lbl_use}}</dt><dd>{{p3_use}}</dd>
         <dt>{{lbl_task}}</dt><dd>{{p3_task}}</dd>
         <dt>{{lbl_sol}}</dt><dd>{{p3_sol}}</dd>
       </dl>
@@ -183,11 +187,12 @@
 <article class="proj p4" id="uurimis" aria-labelledby="h4x">
   <div class="proj-in flip">
     <header class="ph">
-      <p class="pname">uurimistöö</p>
+      <p class="pname">{{p4_name}}</p>
       <h2 id="h4x">{{p4_h}}</h2>
     </header>
     <div class="body">
       <dl class="ts">
+        <dt>{{lbl_use}}</dt><dd>{{p4_use}}</dd>
         <dt>{{lbl_task}}</dt><dd>{{p4_task}}</dd>
         <dt>{{lbl_sol}}</dt><dd>{{p4_sol}}</dd>
       </dl>
@@ -215,11 +220,12 @@
 <article class="proj p5" id="leads" aria-labelledby="h5x">
   <div class="proj-in">
     <header class="ph">
-      <p class="pname">Lead finder</p>
+      <p class="pname">{{p5_name}}</p>
       <h2 id="h5x">{{p5_h}}</h2>
     </header>
     <div class="body">
       <dl class="ts">
+        <dt>{{lbl_use}}</dt><dd>{{p5_use}}</dd>
         <dt>{{lbl_task}}</dt><dd>{{p5_task}}</dd>
         <dt>{{lbl_sol}}</dt><dd>{{p5_sol}}</dd>
       </dl>
@@ -246,6 +252,50 @@
   </div>
 </article>
 
+<!-- 6. CRM -->
+<article class="proj p6 dark" id="crm" aria-labelledby="h6x">
+  <div class="proj-in flip">
+    <header class="ph">
+      <p class="pname">{{p6_name}}</p>
+      <h2 id="h6x">{{p6_h}}</h2>
+    </header>
+    <div class="body">
+      <dl class="ts">
+        <dt>{{lbl_use}}</dt><dd>{{p6_use}}</dd>
+        <dt>{{lbl_task}}</dt><dd>{{p6_task}}</dd>
+        <dt>{{lbl_sol}}</dt><dd>{{p6_sol}}</dd>
+      </dl>
+      <details>
+        <summary>{{lbl_how}}</summary>
+        <ul><li>{{p6_d1}}</li><li>{{p6_d2}}</li><li>{{p6_d3}}</li><li>{{p6_d4}}</li><li>{{p6_d5}}</li></ul>
+      </details>
+      <p class="stack"><span class="vh">{{lbl_stack}}: </span>Python · FastAPI · Postgres · Telegram Bot API · Render</p>
+      <p class="meta">{{p6_meta}}</p>
+    </div>
+    <div class="scene kanban" aria-hidden="true" data-ms="1300" data-hold="4200">
+      <p class="kb-top"><span class="demo">{{demo}}</span></p>
+      <div class="kb">
+        <div class="kcol"><p class="kh">{{s6_new}}</p>
+          <div class="kc"><b>Marko T.</b><span class="src-b">e-mail</span></div>
+          <div class="kc move" data-at="1" data-until="3"><b>Ольга К.</b><span class="src-b">Instagram</span></div>
+        </div>
+        <div class="kcol"><p class="kh">{{s6_talk}}</p>
+          <div class="kc"><b>Anna L.</b><span class="src-b">web</span></div>
+          <div class="kc move" data-at="3" data-until="4"><b>Ольга К.</b><span class="src-b">Instagram</span></div>
+        </div>
+        <div class="kcol"><p class="kh">{{s6_booked}}</p>
+          <div class="kc move" data-at="4" data-until="5"><b>Ольга К.</b><span class="src-b">{{s6_time}}</span></div>
+        </div>
+        <div class="kcol"><p class="kh">{{s6_paid}}</p>
+          <div class="kc"><b>Ivan P.</b><span class="sum">+90 €</span></div>
+          <div class="kc move" data-at="5"><b>Ольга К.</b><span class="sum">+120 €</span></div>
+        </div>
+      </div>
+      <div class="toast dk" data-at="2" data-until="3"><span class="tg">✈</span><div><b>{{s6_rem_h}}</b><span>{{s6_rem_t}}</span></div></div>
+    </div>
+  </div>
+</article>
+
 <section class="how" id="how" aria-labelledby="how-h">
   <h2 id="how-h">{{how_h}}</h2>
   <div class="how-list">
@@ -262,7 +312,7 @@
 </section>
 </main>
 
-<footer class="foot"><p>{{foot}}</p><ul class="langs">{{langlinks}}</ul></footer>
+<footer class="foot"><ul class="langs">{{langlinks}}</ul></footer>
 <script src="/assets/app.js?v={{ver}}" defer></script>
 </body>
 </html>

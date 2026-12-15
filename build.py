@@ -15,21 +15,22 @@ LOCALE = {"ru": "ru_RU", "en": "en_US", "et": "et_EE"}
 NAMES = {"ru": "RU", "en": "EN", "et": "ET"}
 
 # Hero graph: projects (filled) and the services they really talk to.
-NODES = {  # id: (x, y, label, kind)
-    "p1": (215, 165, "Booking Hub", "p"), "p2": (150, 300, "IG Assistant", "p"),
-    "p3": (480, 150, "TrafficHub", "p"), "p4": (575, 300, "uurimistöö", "p"),
-    "p5": (380, 265, "Lead finder", "p"),
-    "tg": (340, 55, "Telegram", "s"), "cal": (105, 55, "Google Calendar", "s"),
-    "web": (65, 180, "{sites}", "s"), "ig": (70, 410, "Instagram", "s"),
-    "gem": (215, 420, "Gemini", "s"), "pl": (360, 410, "Google Places", "s"),
-    "mail": (490, 420, "SMTP/IMAP", "s"), "cl": (600, 405, "Claude", "s"),
-    "pg": (600, 55, "Postgres", "s"), "pb": (650, 165, "postback", "s"),
-    "doc": (655, 225, ".docx/.pdf", "s"),
+NODES = {  # id: (x, y, label, kind); {key} labels come from strings
+    "p1": (210, 150, "{p1_name}", "p"), "p2": (140, 300, "{p2_name}", "p"),
+    "p3": (520, 140, "{p3_name}", "p"), "p4": (600, 305, "{p4_name}", "p"),
+    "p5": (400, 230, "{p5_name}", "p"), "p6": (330, 345, "{p6_name}", "p"),
+    "tg": (370, 50, "Telegram", "s"), "cal": (120, 50, "Google Calendar", "s"),
+    "web": (55, 195, "{n_sites}", "s"), "ig": (70, 425, "Instagram", "s"),
+    "gem": (205, 445, "Gemini", "s"), "pl": (440, 445, "Google Places", "s"),
+    "mail": (575, 435, "SMTP/IMAP", "s"), "cl": (705, 405, "Claude", "s"),
+    "pg": (665, 50, "Postgres", "s"), "pb": (705, 165, "postback", "s"),
+    "doc": (700, 232, ".docx/.pdf", "s"),
 }
 EDGES = [("p1", "tg"), ("p1", "cal"), ("p1", "web"), ("p2", "ig"), ("p2", "gem"), ("p2", "p1"),
          ("p3", "tg"), ("p3", "pg"), ("p3", "pb"), ("p4", "cl"), ("p4", "doc"),
-         ("p5", "pl"), ("p5", "cl"), ("p5", "mail"), ("p5", "tg")]
-PACKETS = {0: 0, 5: 1.1, 6: 2.0, 9: .6, 11: 1.6, 13: 2.6, 4: 2.9, 1: 1.9}  # edge index -> begin offset
+         ("p5", "pl"), ("p5", "cl"), ("p5", "mail"), ("p5", "tg"),
+         ("p6", "p1"), ("p6", "p2"), ("p6", "p5"), ("p6", "p3")]
+PACKETS = {0: 0, 5: 1.1, 6: 2.0, 9: .6, 11: 1.6, 13: 2.6, 4: 2.9, 1: 1.9, 15: .9, 17: 2.3, 18: 1.4}  # edge index -> begin offset
 
 
 def graph(t):
@@ -42,11 +43,11 @@ def graph(t):
     for i, d in PACKETS.items():
         out.append(f'<circle class="pk" r="3.2"><animateMotion dur="3.4s" begin="-{d}s" repeatCount="indefinite"><mpath href="#e{i}"/></animateMotion></circle>')
     for k, (x, y, label, kind) in NODES.items():
-        label = html.escape(label.replace("{sites}", t["n_sites"]))
+        label = html.escape(re.sub(r"\{(\w+)\}", lambda m: t[m[1]], label))
         w = len(label) * 7.6 + 26
         out.append(f'<g class="n n-{kind} n-{k}"><rect x="{x - w / 2:.0f}" y="{y - 14}" width="{w:.0f}" height="28" rx="14"/>'
                    f'<text x="{x}" y="{y + 4.5}" text-anchor="middle">{label}</text></g>')
-    return (f'<svg viewBox="0 0 720 460" role="img" aria-label="{html.escape(t["graph_label"])}">'
+    return (f'<svg viewBox="0 0 760 480" role="img" aria-label="{html.escape(t["graph_label"])}">'
             + "".join(out) + "</svg>")
 
 
