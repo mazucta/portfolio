@@ -7,7 +7,7 @@ Self-checks run on every build: same keys in every language, no {{placeholder}} 
 import html, json, os, re, time
 from strings import LANGS
 
-BASE = os.environ.get("BASE_URL", "https://mazucta.onrender.com").rstrip("/")
+BASE = os.environ.get("BASE_URL", "https://portfolio-3qug.onrender.com").rstrip("/")
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "site")
 PATHS = {"ru": "/", "en": "/en/", "et": "/et/"}
